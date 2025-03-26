@@ -2,6 +2,8 @@
 **LLM studio** se usa por que  nos permite conectarnos con modelos de lenaguaje desde python y obtener un strem de datos en tiempo real, bajarlos desde internet sin navegar en un navegador, y optimizacion en gpu, es nesario llm por que si solo creamos una funcion en pyhon no nos ofrece los beneficios que nos trae llm studio
 a futuro le propondremos al cliente pasarse a google api AI
 
+se usara  y se creo la herramienta de codigo libre **LLM-Chat-template** :https://github.com/jero98772/LLM-Chat-template
+para automatizar la creacion de "chatbot personalizado" y no hacerlo mas de una vez
 
 # Estándar de Programación para Python, JavaScript y CSS
 
